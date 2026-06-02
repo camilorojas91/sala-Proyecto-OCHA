@@ -1,0 +1,14 @@
+## Example environment variables for Kobo connection
+# Copy this file to .Renviron and fill the values, do NOT commit real credentials.
+
+# Kobo API token (do NOT paste into repo)
+KOBO_TOKEN=
+
+# Kobo form UID (example: aJTkrwaE7HKQ7rZ83JTU9i)
+KOBO_FORM_UID=
+
+# Kobo base API URL (default for EU instance)
+KOBO_API_URL=https://eu.kobotoolbox.org
+
+# Optional: API page size for extraction
+KOBO_PAGE_SIZE=1000
